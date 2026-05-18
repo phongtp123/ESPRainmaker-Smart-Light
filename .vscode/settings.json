@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "iot_button.h": "c",
+        "light_driver.h": "c"
+    }
+}

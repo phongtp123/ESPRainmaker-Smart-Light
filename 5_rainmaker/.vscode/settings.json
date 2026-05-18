@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "app_priv.h": "c",
+        "cstdint": "c",
+        "compare": "c"
+    }
+}
